@@ -1,1 +1,0 @@
-{"version":3,"file":"commands.js","sourceRoot":"","sources":["../../../../src/common/constants/commands.ts"],"names":[],"mappings":";;;AAGa,QAAA,QAAQ,GAAG;IACtB,QAAQ,EAAE,UAAU;IACpB,KAAK,EAAE,OAAO;IACd,cAAc,EAAE,gBAAgB;IAChC,WAAW,EAAE,aAAa;IAC1B,cAAc,EAAE,gBAAgB;IAChC,mBAAmB,EAAE,qBAAqB;CAClC,CAAC"}
